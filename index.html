@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nour Ridene ❤️</title>
+
+<!-- Romantic Font -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fff0f5, #ffe6f0);
+  color: #333;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 25px;
+  background: rgba(255, 204, 213, 0.9);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+}
+
+header h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+  color: #b30059;
+  margin: 0;
+}
+
+/* Navigation */
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #800040;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Sections */
+section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.content {
+  max-width: 700px;
+  background: rgba(255,255,255,0.6);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  color: #b30059;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #ff6699;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #ff4d88;
+}
+
+/* Hidden Message */
+#hiddenMessage {
+  display: none;
+  margin-top: 20px;
+  font-size: 20px;
+  color: #b30059;
+}
+
+/* Falling Hearts */
+.heart {
+  position: fixed;
+  top: -10px;
+  width: 15px;
+  height: 15px;
+  background: #ff6699;
+  transform: rotate(-45deg);
+  animation: fall linear forwards;
+  pointer-events: none;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: #ff6699;
+  border-radius: 50%;
+}
+
+.heart::before { top: -7px; }
+.heart::after { left: 7px; }
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(-45deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Nour Ridene ❤️</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#us">Us</a>
+    <a href="#love">For You</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+  <div class="content">
+    <h2>My Wife 💕</h2>
+    <p>Nour Ridene… you are perfect to me. Exactly as you are.</p>
+    <p>I love being with you. Talking to you, laughing with you, just existing with you… it all means everything to me.</p>
+    <p>You are my peace, my happiness, and I love you endlessly. ❤️</p>
+  </div>
+</section>
+
+<!-- US -->
+<section id="us">
+  <div class="content">
+    <h2>Us 💞</h2>
+    <p>What we have is real. And that’s what makes it so special.</p>
+    <p>I don’t need anything else when I have you. Just being with you is enough for me.</p>
+    <p>I choose you every day. And I always will. ❤️</p>
+  </div>
+</section>
+
+<!-- LOVE -->
+<section id="love">
+  <div class="content">
+    <h2>For You 💌</h2>
+    <p>🌹 Thank you for being the best soulmate I could ever ask for.</p>
+    <p>🌹 Thank you for your love, your patience, and your heart.</p>
+    <p>🌹 I see you, I appreciate you, and I will always stand by you.</p>
+    <p>🌹 You are not alone. You have me, always. ❤️</p>
+    <p>🌹 I love you endlessly, Nour Ridene.</p>
+
+    <button onclick="showMessage()">Click me 💖</button>
+    <div id="hiddenMessage">You are my forever. ❤️</div>
+  </div>
+</section>
+
+<script>
+function showMessage() {
+  document.getElementById("hiddenMessage").style.display = "block";
+}
+
+/* Continuous falling hearts */
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 8000);
+}
+
+setInterval(createHeart, 200);
+</script>
+
+</body>
+</html>
